@@ -1,6 +1,6 @@
 # 🎹 Web Mania Next
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![License](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)
 ![Electron](https://img.shields.io/badge/Platform-Electron-47848F.svg)
 ![HTML5 Canvas](https://img.shields.io/badge/Tech-Canvas%20%7C%20Node.js-E34F26.svg)
 ![Renderer](https://img.shields.io/badge/Renderer-D3D11%20%7C%20D3D12%20%7C%20Graphite-6366f1.svg)
@@ -119,6 +119,6 @@
 
 ## 📄 开源协议
 
-本项目基于 [MIT License](LICENSE) 协议开源。
+本项目基于 [MITNC-1.0（MIT + NO CLAUDE）License](LICENSE) 协议发布（source-available，非 OSI 开源许可）。
 
 Copyright (c) 2026 [hxc1818](https://github.com/hxc1818)
